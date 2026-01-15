@@ -1,0 +1,5 @@
+﻿<Properties StartupConfiguration="{9210EF33-C244-4651-97C5-F16731461B7D}|Default">
+  <MonoDevelop.Ide.ItemProperties.UnitTestApp.Tests FirstBuild="True" />
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.ItemProperties.UnitTestApp PreferredExecutionTarget="MonoDevelop.Default" FirstBuild="True" />
+</Properties>

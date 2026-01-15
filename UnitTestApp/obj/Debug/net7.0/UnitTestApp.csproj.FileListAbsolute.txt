@@ -1,0 +1,15 @@
+/Users/vishwaschaugule/Projects/UnitTestApp/UnitTestApp/bin/Debug/net7.0/UnitTestApp
+/Users/vishwaschaugule/Projects/UnitTestApp/UnitTestApp/bin/Debug/net7.0/UnitTestApp.deps.json
+/Users/vishwaschaugule/Projects/UnitTestApp/UnitTestApp/bin/Debug/net7.0/UnitTestApp.runtimeconfig.json
+/Users/vishwaschaugule/Projects/UnitTestApp/UnitTestApp/bin/Debug/net7.0/UnitTestApp.dll
+/Users/vishwaschaugule/Projects/UnitTestApp/UnitTestApp/bin/Debug/net7.0/UnitTestApp.pdb
+/Users/vishwaschaugule/Projects/UnitTestApp/UnitTestApp/obj/Debug/net7.0/UnitTestApp.csproj.AssemblyReference.cache
+/Users/vishwaschaugule/Projects/UnitTestApp/UnitTestApp/obj/Debug/net7.0/UnitTestApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vishwaschaugule/Projects/UnitTestApp/UnitTestApp/obj/Debug/net7.0/UnitTestApp.AssemblyInfoInputs.cache
+/Users/vishwaschaugule/Projects/UnitTestApp/UnitTestApp/obj/Debug/net7.0/UnitTestApp.AssemblyInfo.cs
+/Users/vishwaschaugule/Projects/UnitTestApp/UnitTestApp/obj/Debug/net7.0/UnitTestApp.csproj.CoreCompileInputs.cache
+/Users/vishwaschaugule/Projects/UnitTestApp/UnitTestApp/obj/Debug/net7.0/UnitTestApp.dll
+/Users/vishwaschaugule/Projects/UnitTestApp/UnitTestApp/obj/Debug/net7.0/refint/UnitTestApp.dll
+/Users/vishwaschaugule/Projects/UnitTestApp/UnitTestApp/obj/Debug/net7.0/UnitTestApp.pdb
+/Users/vishwaschaugule/Projects/UnitTestApp/UnitTestApp/obj/Debug/net7.0/UnitTestApp.genruntimeconfig.cache
+/Users/vishwaschaugule/Projects/UnitTestApp/UnitTestApp/obj/Debug/net7.0/ref/UnitTestApp.dll
